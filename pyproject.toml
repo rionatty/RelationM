@@ -9,7 +9,7 @@ readme = "README.md"
 dynamic = ["version"]
 dependencies = [
     "frappe>=15.33.0,<16.0.0",
-    "erpnext~=15.28.0"
+    "erpnext>=15.28.0"
 ]
 
 [build-system]
